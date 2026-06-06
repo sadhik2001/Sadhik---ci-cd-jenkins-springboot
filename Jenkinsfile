@@ -3,13 +3,13 @@ pipeline {
 
     environment {
         DOCKERHUB_CREDENTIALS = credentials('dockerhub-credentials')
-        IMAGE_NAME = "your-dockerhub-username/springboot-ci-cd"
+        IMAGE_NAME = "sadhik2001/springboot-ci-cd"
     }
 
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/your-username/ci-cd-jenkins-springboot.git'
+                git branch: 'main', url: 'https://github.com/sadhik2001/Sadhik---ci-cd-jenkins-springboot.git'
             }
         }
 
